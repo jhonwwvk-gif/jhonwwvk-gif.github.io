@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jhonwwvk_gif.twa",
+        "sha256_cert_fingerprints": ["80:01:DE:8B:83:97:64:F8:8B:35:5A:B5:95:4F:E2:EA:2E:E7:77:70:63:B1:1D:23:E3:43:E4:43:FB:E1:0A:18"]
+      }
+    }]
